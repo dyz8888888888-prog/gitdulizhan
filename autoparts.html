@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechLux AUTOPARTS - Professional automotive parts and accessories for car care businesses">
+  <title>TechLux - AUTOPARTS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="layout">
+  <div class="page-transition">
+    <div class="page-transition__spinner"></div>
+  </div>
+
+  <nav class="page-nav">
+    <div class="page-nav__inner">
+      <a href="index.html" class="page-nav__logo">TechLux</a>
+      <div class="page-nav__links">
+        <a href="home.html" class="page-nav__link">Home</a>
+        <a href="index.html" class="page-nav__link">Plastic Floor</a>
+        <a href="autoparts.html" class="page-nav__link page-nav__link--active">Auto Parts</a>
+        <a href="about.html" class="page-nav__link">About Us</a>
+        <a href="contact.html" class="page-nav__link">Contact</a>
+      </div>
+      <button class="page-nav__toggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page-nav__mobile">
+    <button class="page-nav__mobile-btn" data-href="home.html">Home</button>
+    <button class="page-nav__mobile-btn" data-href="index.html">Plastic Floor</button>
+    <button class="page-nav__mobile-btn" data-href="autoparts.html">Auto Parts</button>
+    <button class="page-nav__mobile-btn" data-href="about.html">About Us</button>
+    <button class="page-nav__mobile-btn" data-href="contact.html">Contact</button>
+  </div>
+
+  <main class="main">
+    <section class="hero hero--autoparts">
+      <div class="hero__background animate-element"></div>
+      <div class="hero__content">
+        <h1 class="hero__title animate-element" data-delay="0.1s">Auto Parts</h1>
+        <p class="hero__subtitle animate-element" data-delay="0.25s">Manufacturer of auto parts&amp;consumables</p>
+        <div class="hero__actions">
+          <a href="contact.html" class="btn btn--primary btn--large animate-element" data-delay="0.4s">Contact Us</a>
+          <a href="index.html" class="btn btn--secondary btn--large animate-element" data-delay="0.4s">View Production</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header scroll-reveal" style="text-align: center;">
+          <h2 class="section__title">Production</h2>
+        </div>
+        <div class="product-grid">
+          <div class="product-grid__item">
+            <img src="2.1.0.png" alt="Air Filters" class="product-grid__image">
+            <span class="product-grid__label">Filter</span>
+          </div>
+          <div class="product-grid__item">
+            <img src="2.1.1.png" alt="Wiper Blades" class="product-grid__image">
+            <span class="product-grid__label">Windscreen Wiper</span>
+          </div>
+          <div class="product-grid__item">
+            <img src="2.1.2.png" alt="Brake Parts" class="product-grid__image">
+            <span class="product-grid__label">Tire Pressure Sensor</span>
+          </div>
+          <div class="product-grid__item">
+            <img src="2.1.3.png" alt="Control Cables" class="product-grid__image">
+            <span class="product-grid__label">Cable</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cta">
+      <div class="container">
+        <div class="cta-card">
+          <h2 class="cta-card__title">Need Help Finding Parts?</h2>
+          <p class="cta-card__desc">Our expert team is ready to assist you with product selection and technical support.</p>
+          <a href="contact.html" class="btn btn--primary btn--large">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+  <div class="page-footer__inner">
+    <div class="page-footer__socials-container">
+      <div class="page-footer__socials">
+        <a href="mailto:contact@techlux.com" class="page-footer__social" aria-label="Email">
+          <img src="email-us.png" alt="Email" width="64" height="64">
+        </a>
+        <a href="#" class="page-footer__social" aria-label="Facebook">
+          <img src="Facebook.png" alt="Facebook" width="64" height="64">
+        </a>
+        <a href="#" class="page-footer__social" aria-label="LinkedIn">
+          <img src="linkin.png" alt="LinkedIn" width="64" height="64">
+        </a>
+        <a href="#" class="page-footer__social" aria-label="WhatsApp">
+          <img src="whatsApp_shareIcon.png" alt="WhatsApp" width="64" height="64">
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer__bottom">
+    <p class="page-footer__copyright">© 2026 TechLux. All Rights Reserved.</p>
+  </div>
+</footer>
+  <script src="js/bundle.js"></script>
+</body>
+</html>
